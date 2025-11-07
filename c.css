@@ -1,0 +1,74 @@
+/* style.css - modern clean theme with dark/light support */
+
+/* CSS variables (defaults will be overridden by JS theme) */
+:root{
+  --accent: #0b71ff;
+  --bg: #071126;
+  --surface: #0b1220;
+  --muted: #9aa4b2;
+  --text: #e6eef8;
+  --card-radius: 12px;
+  --glass: rgba(255,255,255,0.03);
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,var(--bg) 0%, #081226 100%);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  transition: background 0.35s ease, color 0.35s ease;
+}
+
+/* Header */
+.site-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:20px 28px;
+  gap:12px;
+}
+.brand{display:flex;align-items:center;gap:14px}
+.avatar{
+  width:64px;height:64px;border-radius:10px;
+  background:linear-gradient(135deg,var(--accent),#6be0ff);
+  display:flex;align-items:center;justify-content:center;font-weight:700;color:#041526;font-size:18px;
+  box-shadow:0 6px 16px rgba(2,6,23,0.6);
+}
+.brand-text .name{font-weight:700;font-size:18px}
+.brand-text .subtitle{font-size:13px;color:var(--muted)}
+
+/* Buttons */
+.btn{
+  display:inline-block;padding:8px 12px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600;border:none;cursor:pointer;
+  box-shadow:0 6px 14px rgba(11,113,255,0.12);
+}
+.btn:focus{outline:3px solid rgba(11,113,255,0.18)}
+.btn-ghost{
+  background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text)
+}
+
+/* Layout */
+.container{max-width:1100px;margin:18px auto;padding:0 20px}
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius:var(--card-radius);padding:18px;margin-bottom:18px;box-shadow:0 8px 28px rgba(2,6,23,0.45);
+}
+
+/* Hero area */
+.hero{display:grid;grid-template-columns:1fr 320px;gap:18px}
+.about h1{margin:0 0 6px}
+.lead{color:var(--muted);margin:8px 0}
+.small{font-size:13px}
+.contact div{margin-top:6px;color:var(--muted)}
+
+.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pill{background:rgba(255,255,255,0.03);padding:6px 10px;border-radius:999px;font-size:13px}
+
+/* Projects */
+.section-header{display:flex;flex-direction:column;gap:6px}
+.project-controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.project-controls input{flex:1;min-width:180px;padding:10px;border-radius:10px;border:1px solid
